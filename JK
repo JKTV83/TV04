@@ -753,8 +753,6 @@ https://167790.global.ssl.fastly.net/6189746bccf0424c112f5476/live_50bbca5029201
 #EXTINF:-1 tvg-logo="https://i.ibb.co/mKHJfpF/0575.png" group-title="→ ENTRETENIMIENTO HD ←",CANAL 69 TV
 https://183.giatvcdn.com/ssh101/ssh101/canal69tv/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/qLZGRBx3/0731.png" group-title="→ ENTRETENIMIENTO HD ←",CLICK TV RADIO
-https://183.giatvcdn.com/ssh101/ssh101/clicktvradio/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/rGYtpVTs/0143.png" group-title="→ ENTRETENIMIENTO HD ←",COMEDY CENTRAL
 http://191.52.214.129:8000/play/a08d
@@ -1807,6 +1805,9 @@ https://canalsur.streamseguro.com/hls/canalsur-u-1080p.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/35dzftXs/0403.png" group-title="→ ECUADOR ←",CAPRICHO TV
 https://video.compuwebecuador.com:3783/live/caprichotvlive.m3u8
 
+#EXTINF:-1 tvg-logo="https://i.ibb.co/qLZGRBx3/0731.png" group-title="→ ENTRETENIMIENTO HD ←",CLICK TV RADIO
+https://183.giatvcdn.com/ssh101/ssh101/clicktvradio/playlist.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.ibb.co/yFmnNBd5/0378.png" group-title="→ ECUADOR ←",COCAVISION
 
 
@@ -2739,6 +2740,9 @@ https://live-evg8.tv360.bitel.com.pe/bitel/dactvSRT/playlist.m3u8?manifestfilter
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/7xt5kdDj/0611.png" group-title="→ PERU ←",DOBLE AA
 https://live.obslivestream.com/dobleaa/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/x8mwprCC/0818.png" group-title="→ PERU ←",DOBLE CC
+https://rtmp.eliniktech.com/DobleC/tracks-v1/index.fmp4.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/rKhzHYVV/0738.png" group-title="→ PERU ←",ECOTV
 https://183.giatvcdn.com/ssh101/ssh101/satipocanal/playlist.m3u8
